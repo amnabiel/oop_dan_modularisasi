@@ -1,0 +1,4 @@
+# daftar library Python yang dibutuhkan oleh program tracker
+# semua modul di bawah ini sudah termasuk dalam Python bawaan
+# jadi tidak perlu instalasi tambahan
+
